@@ -185,7 +185,7 @@
 </tr>
 <tr>
 <td>シエラ</td>
-<td>Xierra</td>
+<td>Xiera</td>
 </tr>
 <tr>
 <td>シー</td>
@@ -276,8 +276,36 @@
 <td>Enga</td>
 </tr>
 <tr>
+<td>ファレグ (ファレグ・アイヴズ)</td>
+<td>Phaleg (Phaleg Ives)</td>
+</tr>
+<tr>
 <td>亜贄萩斗</td>
 <td>Hagito Anie</td>
+</tr>
+<tr>
+<td>ベトール (ベトール・ゼラズニイ)</td>
+<td>Bethor (Bethor Zelazny)</td>
+</tr>
+<tr>
+<td>オークゥ (オークゥ・ミラー)</td>
+<td>Och (Och Miller)</td>
+</tr>
+<tr>
+<td>フル (フル・J・ラスヴィッツ)</td>
+<td>Phul (Phul J. Lasswitz)</td>
+</tr>
+<tr>
+<td>アラトロン (アラトロン・トルストイ)</td>
+<td>Aratron (Aratron Tolstoy)</td>
+</tr>
+<tr>
+<td>オフィエル (オフィエル・ハーバート)</td>
+<td>Ophiel (Ophiel Herbert)</td>
+</tr>
+<tr>
+<td>アーデム (サー・アーデム・S)</td>
+<td>Ardem (Sir Ardem S.)</td>
 </tr>
 <tr>
 <td>ナウラ三姉妹</td>
