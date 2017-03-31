@@ -22,3 +22,9 @@
 </ul>
 </li>
 </ul>
+
+<h3>References on names</h3>
+<ul>
+<li><p>On the subject of <b>Xiera</b>: <a href="http://dengekionline.com/elem/000/001/205/1205236/">Dengeki</a> and <a href="http://www.4gamer.net/games/120/G012075/20160121059/">4Gamer</a> (Japanese gaming websites) were both given the names of key EPISODE 4 character names in both their English and Japanese names by SEGA themselves.</p></li>
+<li><p>On the subject of <b>Dark Falz Loser</b>: Dark Falz Loser is not a joke by us, but rather the actual name for him.<br>Without going into spoiler territory, the name in Japanese is <b>ルーサー</b>, Romanji: Ruusaa. And the entity himself, <b>【敗者】</b> which 敗者 is a <a href="http://ejje.weblio.jp/content/%E6%95%97%E8%80%85">noun for loser/defeated/failure</a>.</li>
+</ul>
