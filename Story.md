@@ -281,7 +281,7 @@
 </tr>
 <tr>
 <td>亜贄萩斗</td>
-<td>Hagito Anie</td>
+<td>Haggith Anie</td>
 </tr>
 <tr>
 <td>ベトール (ベトール・ゼラズニイ)</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td>アーデム (サー・アーデム・S)</td>
-<td>Ardem (Sir Ardem S.)</td>
+<td>Adam (Sir Adam S.)</td>
 </tr>
 <tr>
 <td>ナウラ三姉妹</td>
