@@ -281,7 +281,7 @@
 </tr>
 <tr>
 <td>亜贄萩斗</td>
-<td>Haggith Anie</td>
+<td>Hagito Anie</td>
 </tr>
 <tr>
 <td>ベトール (ベトール・ゼラズニイ)</td>
