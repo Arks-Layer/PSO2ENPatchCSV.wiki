@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td>アーデム (サー・アーデム・S)</td>
-<td>Adam (Sir Adam S.)</td>
+<td>Ardem (Sir Ardem S.)</td>
 </tr>
 <tr>
 <td>ナウラ三姉妹</td>
