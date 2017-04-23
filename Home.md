@@ -15,8 +15,8 @@
 <li><p><strong>DO NOT CHANGE</strong> the line's code (ex: Ep3_Quna#0). Only edit the text in the quotes!</p></li>
 <li><p>The tag &lt;br&gt; starts the translations on a new line. Only worry about these if formatting is necessary (Client orders, daily orders, etc.) Normal NPC chatter/story text _should_ automatically do this.</p></li>
 <li><p>The tag &lt;%me&gt; puts the player's name where the tag is.</p></li>
-<li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
 <li><p>The minimum supported resolution is 1280x720, text should not cut off at this resolution. There are no guarantees for lower resolutions.</p>
+<li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
 
 <ul class="task-list">
 <li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
