@@ -1,0 +1,68 @@
+You may use the terms in the reference category for your convenience when translating. We hope this will help in uniformity of the terms used in translations.
+
+=Class Names=
+{|
+! Japanese !! English !! Abbr.
+|-
+| ハンター || Hunter || Hu
+|-
+| レンジャー || Ranger || Ra
+|-
+| フォース || Force || Fo
+|-
+| ファイター || Fighter || Fi
+|-
+| ガンナー || Gunner || Gu
+|-
+| テクター || Techer || Te
+|-
+| ブレイバー || Braver || Br
+|-
+| バウンサー || Bouncer || Bo
+|-
+| サモナー || Summoner || Su
+|-
+|}
+
+
+=Weapons=
+{|
+! Japanese !! English 
+|-
+| ソード || Sword 
+|-
+| ワイヤードランス || Wired Lance
+|-
+| パルチザン || Partizan
+|-
+| ツインダガー  || Twin Dagger
+|-
+| ダブルセイバー || Double Saber
+|-
+| ナックル || Knuckle
+|-
+| ガンスラッシュ || Gunslash
+|-
+| カタナ || Katana
+|-
+| デュアルブレード || Dual Blade
+|-
+| アサルトライフル || Assault Rifle
+|-
+| ランチャー || Launcher
+|-
+| ツインマシンガン || Twin Machinegun
+|-
+| バレットボウ || Bullet Bow
+|-
+| ロッド || Rod
+|-
+| タリス || Talis
+|-
+| ウォンド || Wand
+|-
+| ジェットブーツ || Jet Boot
+|-
+| タクト || Takt
+|}
+
