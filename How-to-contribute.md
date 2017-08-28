@@ -1,5 +1,3 @@
-# How to contribute to the PSO2 Patch
-
 ## Common Github Terminology
 
 **Repository**: This is where all the patch files are. Our repo (short for repository) is https://github.com/Arks-Layer/PSO2ENPatchCSV.
