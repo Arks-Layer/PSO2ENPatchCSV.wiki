@@ -97,7 +97,7 @@ co_046001_0010#0,"""Our target's moving further at high speeds!"""
 co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it still have this much power...?!<br>Please be careful!"""
 ```
 4. Save the file and go back to Github Desktop. 
-5. The file will be changed with your translation. This does NOT mean it's in the patch yet! You'll need to create a PR in the next section first. Click the "Changes" tab (select your repository if it's not selected) and type a short summary. Then click "Commit to EN".
+5. Click the "Changes" tab (select your repository if it's not selected) and type a short summary of what you've done. Then click "Commit to EN".
 6. Once this completes, you'll need to click "Push Origin" in the top center/right area. This will sync your changes to your online fork. **This does NOT mean it is in the patch yet!** You'll need to create a PR in the next section first.
 </details>
 
