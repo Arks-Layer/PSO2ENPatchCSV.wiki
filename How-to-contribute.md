@@ -30,7 +30,7 @@ If you are more comfortable editing local files with an editor like Notepad++, i
 1. Download it from https://desktop.github.com/
 1. Once you've opened it, click "Sign into Github.com". Enter your username and password.
 2. Then enter the name you'd like to be displayed, and your email.
-3. On the online fork you made, click the green "Clone or download" button on the main page. Click the clipboard icon next to the text to copy it. (It should be something like "https://github.com/AidasTutorialAccount/PSO2ENPatchCSV.git").
+3. On the online fork you made under your name, click the green "Clone or download" button on the main page. Click the clipboard icon next to the text to copy it. (It should be something like "https://github.com/AidasTutorialAccount/PSO2ENPatchCSV.git" with your name instead of AidasTutorialAccount).
 4. In Github Desktop, click "Clone a repository" and enter the copied text for the URL box. Then hit "Clone".
 
 Congrats, you've made a local copy of your online repo! \ o /</details>
