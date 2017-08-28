@@ -4,25 +4,53 @@
 
 **Repository**: This is where all the patch files are. Our repo (short for repository) is https://github.com/Arks-Layer/PSO2ENPatchCSV.
 
-**Fork**: A fork is a copy of our repo that is saved under your name. example: https://github.com/Aida-Enna/PSO2ENPatchCSV.
+**Fork**: A fork is a copy of our repo that is saved under your name. Example: https://github.com/Aida-Enna/PSO2ENPatchCSV.
 
 **Pull Request**: This is a request for us to look at your awesome translations. It shows the difference between your fork and the main repo, so we can discuss changes and stuff. (Typically called a PR for short)
 
 **Merging**: This is what happens when your PR is approved - Your changes are brought into the main repo and will be in the next build of the patch.
 
+If you'd like more information about how Github works, feel free to take the highly recommended tutorial here: https://guides.github.com/activities/hello-world/
+
 ## Getting started
 **Quick overview of the process**: The way it works is that we have a "repository" with all the patch files in it - You make your own "fork" (version of it) and edit the fork. Once you've made your edits to your fork, you send a "pull request" (a request for us to look at your awesome translations), and then we "merge" them (put it in the main patch).
 
-There's several different methods to get started with helping out - I'll detail the 3 most common ones. Click on a topic to view it.
+### Making Your Own Fork
+
+This part will only have to be done once - Go to https://github.com/Arks-Layer/PSO2ENPatchCSV and click the "Fork" button in the top right.
+![](http://i.imgur.com/YStxDDy.png)
+This will create a copy of the repo in your name. For example, if my username was "AidasTutorialAccount", my fork would be available at https://github.com/AidasTutorialAccount/PSO2ENPatchCSV.
+
+This fork is what you will edit in the next step.
+
+### Finding text to translate/edit
+
+There's several different methods to edit the files. Each person prefers a different method. I'll detail the most common ones here.
+
+**Scenario**: We've found some untranslated text in the Mother EQ! We see an untranslated NPC string in our chatlog:
+
+```目標、さらに移動速度上昇！
+目標の反応に異常を感知！
+こんな力を残していたなんて……
+気を付けてください！```
+
+We copy the first sentence from the chatlog. If it's not copy-able, you can take a picture and use some OCR programs to read it for you (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
+
+On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-public room and type "#jpsearch 目標、さらに移動速度上昇！".
+![](http://i.imgur.com/nLgNlBZ.png)
+This tells us that the text we want to translate is in the "co_046001.csv" file.
+
+### Editing/Translating The Files
 
 <details>
   <summary>1) Using Arks-Layer Online Editor (Easy)</summary>
-  W-I-P
+  Work in progress, will be updated when it's ready.
 </details>
 
 <details>
   <summary>2) Using GitHub's Online Editor (Easy)</summary>
-  whatever
+  
+
 </details>
 
 <details>
