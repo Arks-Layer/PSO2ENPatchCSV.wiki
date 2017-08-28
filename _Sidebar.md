@@ -3,7 +3,7 @@
 </h2>
 
 <ul class="task-list">
-<li><a href="https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki">How to Contribute</a></li>
+<li><a href="https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki/How-to-contribute">How to Contribute</a></li>
 <li>
 <a href="Reference">Reference</a>
 
