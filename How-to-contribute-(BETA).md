@@ -65,7 +65,6 @@ This tells us that the text we want to translate is in the "co_046001.csv" file.
 
 <details>
   <summary>2) Using GitHub's Online Editor (Easy)</summary>
-
 1. In your online fork's main page, click "Find File" and paste the file you're looking for, "co_046001.csv".
 2. Click the result and you'll be taken to the file's page. For instance, this file should be in https://github.com/AidasTutorialAccount/PSO2ENPatchCSV/blob/EN/Dialogue/Mid-Mission/EP4/co_046001.csv (Replacing AidasTutorialAccount with your username)
 3. Now, this file is translated, but if it were _not_, it would look like this:
@@ -79,10 +78,45 @@ co_046001_0010#0,"""Our target's moving further at high speeds!"""
 co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it still have this much power...?!<br>Please be careful!"""
 ```
 5. Type a short summary at the buttom, and hit Commit Changes.
-6. The file will be changed with your translation. This does NOT mean it's in the patch yet! You'll need to create a PR in the next section first.
+6. The file will be changed with your translation. **This does NOT mean it is in the patch yet!** You'll need to create a PR in the next section first.
 </details>
 
 <details>
   <summary>3) Using a local copy of your fork (Advanced)</summary>
-  whatever
+1. Find the local file that you want to edit. In this case, it's "co_046001.csv", which is wherever your repo was saved, then in the /Dialogue/Mid-Mission/EP4/ folder.
+2. Now, this file is translated, but if it were _not_, it would look like this:
+```
+co_046001_0010#0,"""目標、さらに移動速度上昇！"""
+co_046001_0020#0,"""目標の反応に異常を感知！<br>こんな力を残していたなんて……<br>気を付けてください！"""
+```
+3. Open the file with an editor ([We recommend Notepad++](https://notepad-plus-plus.org/)) and make your edits. You'll write your translation inbetween the triple quotes (additional formatting information is available below) like so:
+```
+co_046001_0010#0,"""Our target's moving further at high speeds!"""
+co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it still have this much power...?!<br>Please be careful!"""
+```
+4. Save the file and go back to Github Desktop. 
+5. The file will be changed with your translation. This does NOT mean it's in the patch yet! You'll need to create a PR in the next section first. Click the "Changes" tab (select your repository if it's not selected) and type a short summary. Then click "Commit to EN".
+6. Once this completes, you'll need to click "Push Origin" in the top center/right area. This will sync your changes to your online fork. **This does NOT mean it is in the patch yet!** You'll need to create a PR in the next section first.
 </details>
+
+
+### Reminders For Editing
+<ul class="task-list">
+<li><p><strong>DO NOT CHANGE</strong> the line's code (ex: Ep3_Quna#0). Only edit the text in the quotes!</p></li>
+<li><p>The tag &lt;br&gt; starts the translations on a new line. Only worry about these if formatting is necessary (Client orders, daily orders, etc.) Normal NPC chatter/story text _should_ automatically do this.</p></li>
+<li><p>The tag &lt;%me&gt; puts the player's name where the tag is.</p></li>
+<li><p>To use quotes inside strings, use \"". For example: "ARKS stands for \""ARTIFICIAL RELICT TO KEEP SPECIES\"". Isn't that neat?"</p></li>
+<li><p>The minimum supported resolution is 1280x720, text should not cut off at this resolution. There are no guarantees for lower resolutions.</p>
+<li><p>Weapon potential descriptions have a maximum limit of 22 characters per line. Lines should be 5 lines max and shouldn't exceed that number for aesthetic purposes, but can if the wording is too big.</p>
+<li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
+
+<ul class="task-list">
+<li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
+</ul>
+</li>
+</ul>
+
+### Creating A Pull Request (Sending Us Your Work)
+
+The final step in this process is sending us a PR with your changes. You *can* edit things and change them after submitting a PR, it will automatically be updated with new changes you make until it's merged.
+
