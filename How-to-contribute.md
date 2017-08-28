@@ -47,7 +47,7 @@ There's several different methods to edit the files. Each person prefers a diffe
 気を付けてください！
 ```
 
-We copy the first sentence from the chatlog. If it's not copy-able, you can take a picture and use some OCR programs to read it for you (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
+We copy the first sentence from the chatlog. If it's not copy-able, you can [take a picture and use some OCR programs to read it for you](https://support.google.com/translate/answer/6142483) (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
 
 On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-public room and type "#jpsearch 目標、さらに移動速度上昇！".
 ![](http://i.imgur.com/nLgNlBZ.png)
