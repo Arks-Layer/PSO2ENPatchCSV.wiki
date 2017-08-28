@@ -27,9 +27,10 @@ If you are more comfortable editing local files with an editor like Notepad++, i
 
 <details>
   <summary>Creating a local copy of your fork (Advanced)</summary>
-  Download and install Github Desktop (https://desktop.github.com/). This program will download a local copy of the repo to your system, and will sync the changes you make to the files with your online fork. 
+  For this, we'll be using Github Desktop. This program will download a local copy of the repo to your system, and will sync the changes you make to the files with your online fork. 
 
-1. Once you've downloaded it and opened it, click "Sign into Github.com". Enter your username and password.
+1. Download it from https://desktop.github.com/
+1. Once you've opened it, click "Sign into Github.com". Enter your username and password.
 2. Then enter the name you'd like to be displayed, and your email.
 3. On the online fork you made, click the green "Clone or download" button on the main page. Click the clipboard icon next to the text to copy it. (It should be something like "https://github.com/AidasTutorialAccount/PSO2ENPatchCSV.git").
 4. In Github Desktop, click "Clone a repository" and enter the copied text for the URL box. Then hit "Clone".
@@ -55,7 +56,7 @@ On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-public 
 
 This tells us that the text we want to translate is in the "co_046001.csv" file.
 
-### Editing/Translating The Files
+### Finding/Editing/Translating The Files
 
 <details>
   <summary>1) Using Arks-Layer Online Editor (Easy)</summary>
@@ -64,7 +65,21 @@ This tells us that the text we want to translate is in the "co_046001.csv" file.
 
 <details>
   <summary>2) Using GitHub's Online Editor (Easy)</summary>
-  
+
+1. In your online fork's main page, click "Find File" and paste the file you're looking for, "co_046001.csv".
+2. Click the result and you'll be taken to the file's page. For instance, this file should be in https://github.com/AidasTutorialAccount/PSO2ENPatchCSV/blob/EN/Dialogue/Mid-Mission/EP4/co_046001.csv (Replacing AidasTutorialAccount with your username)
+3. Now, this file is translated, but if it were _not_, it would look like this:
+```
+co_046001_0010#0,"""目標、さらに移動速度上昇！"""
+co_046001_0020#0,"""目標の反応に異常を感知！<br>こんな力を残していたなんて……<br>気を付けてください！"""
+```
+4. Click the pencil icon (![](http://i.imgur.com/skt3M7x.png)) and you'll open the Github Online Editor. You'll write your translation inbetween the triple quotes (additional formatting information is available below) like so:
+```
+co_046001_0010#0,"""Our target's moving further at high speeds!"""
+co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it still have this much power...?!<br>Please be careful!"""
+```
+5. Type a short summary at the buttom, and hit Commit Changes.
+6. The file will be changed with your translation. This does NOT mean it's in the patch yet! You'll need to create a PR in the next section first.
 </details>
 
 <details>
