@@ -23,7 +23,20 @@ This will create a copy of the repo in your name. For example, if my username wa
 
 This fork is what you will edit in the next step.
 
-### Finding text to translate/edit
+If you are more comfortable editing local files with an editor like Notepad++, it's recommended to make a local fork as well. Click below for instructions on how to do it.
+
+<details>
+  <summary>Creating a local copy of your fork (Advanced)</summary>
+  Download and install Github Desktop (https://desktop.github.com/). This program will download a local copy of the repo to your system, and will sync the changes you make to the files with your online fork. 
+
+1. Once you've downloaded it and opened it, click "Sign into Github.com". Enter your username and password.
+2. Then enter the name you'd like to be displayed, and your email.
+3. On the online fork you made, click the green "Clone or download" button on the main page. Click the clipboard icon next to the text to copy it. (It should be something like "https://github.com/AidasTutorialAccount/PSO2ENPatchCSV.git").
+4. In Github Desktop, click "Clone a repository" and enter the copied text for the URL box. Then hit "Clone".
+
+Congrats, you've made a local copy of your online repo! \ o /</details>
+
+### Finding Text To Translate/Edit
 
 There's several different methods to edit the files. Each person prefers a different method. I'll detail the most common ones here.
 
@@ -32,12 +45,14 @@ There's several different methods to edit the files. Each person prefers a diffe
 ```目標、さらに移動速度上昇！
 目標の反応に異常を感知！
 こんな力を残していたなんて……
-気を付けてください！```
+気を付けてください！
+```
 
 We copy the first sentence from the chatlog. If it's not copy-able, you can take a picture and use some OCR programs to read it for you (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
 
 On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-public room and type "#jpsearch 目標、さらに移動速度上昇！".
 ![](http://i.imgur.com/nLgNlBZ.png)
+
 This tells us that the text we want to translate is in the "co_046001.csv" file.
 
 ### Editing/Translating The Files
@@ -50,7 +65,6 @@ This tells us that the text we want to translate is in the "co_046001.csv" file.
 <details>
   <summary>2) Using GitHub's Online Editor (Easy)</summary>
   
-
 </details>
 
 <details>
