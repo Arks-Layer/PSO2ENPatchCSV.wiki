@@ -1,6 +1,6 @@
 <h2>Interested in contributing to the PSO2 English patch?</h2>
 
-<p>There's a quick guide on <a href="https://github.com/Arks-Layer/PSO2ENPatchCSV/"><strong>the main page</strong></a>.</p>
+<p>A full guide is available <a href="https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki/How-to-contribute"><strong>right here</strong></a>.</p>
 
 <p>Check the <a href="https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki/Reference"><strong>Reference</strong></a> for the terms used in PSO2JP.</p>
 
