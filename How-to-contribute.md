@@ -1,4 +1,4 @@
-# How to contribute (BETA)
+# How to contribute to the PSO2 Patch
 
 ## Common Github Terminology
 
