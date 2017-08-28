@@ -65,6 +65,7 @@ This tells us that the text we want to translate is in the "co_046001.csv" file.
 
 <details>
   <summary>2) Using GitHub's Online Editor (Easy)</summary>
+
 1. In your online fork's main page, click "Find File" and paste the file you're looking for, "co_046001.csv".
 2. Click the result and you'll be taken to the file's page. For instance, this file should be in https://github.com/AidasTutorialAccount/PSO2ENPatchCSV/blob/EN/Dialogue/Mid-Mission/EP4/co_046001.csv (Replacing AidasTutorialAccount with your username)
 3. Now, this file is translated, but if it were _not_, it would look like this:
@@ -83,6 +84,7 @@ co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it s
 
 <details>
   <summary>3) Using a local copy of your fork (Advanced)</summary>
+
 1. Find the local file that you want to edit. In this case, it's "co_046001.csv", which is wherever your repo was saved, then in the /Dialogue/Mid-Mission/EP4/ folder.
 2. Now, this file is translated, but if it were _not_, it would look like this:
 ```
@@ -120,3 +122,12 @@ co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it s
 
 The final step in this process is sending us a PR with your changes. You *can* edit things and change them after submitting a PR, it will automatically be updated with new changes you make until it's merged.
 
+1. Open your Fork's main page
+2. Click "Pull Requests" at the top
+3. Click "New Pull Request"
+4. Look over your changes and make sure everything is as you want it, then click "Create Pull Request".
+5. Give it a title and write a summary of the changes and anything else you need to explain.
+6. Once you're ready, click "Create pull request" and it'll be sent to us and posted in the #translations-public room.
+7. Someone from the team will look over it, comment on anything that needs to be fixed or what fails, and eventually merge it into the patch if everything works out.
+
+Congratulations, you've helped work on the PSO2 English patch! Your changes will show the next time the patch is built, which is typically weekly. Thank you very much! \o/
