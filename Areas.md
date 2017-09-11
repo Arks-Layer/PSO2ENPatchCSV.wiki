@@ -20,7 +20,7 @@
 </tr>
 <tr>
 <td>惑星ヴォパル</td>
-<td>Planet Vopar</td>
+<td>Planet Wopal</td>
 </tr>
 <tr>
 <td>惑星ハルコタン</td>
