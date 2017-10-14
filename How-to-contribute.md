@@ -99,23 +99,6 @@ co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it s
 6. Once this completes, you'll need to click "Push Origin" in the top center/right area. This will sync your changes to your online fork. **This does NOT mean it is in the patch yet!** You'll need to create a PR in the next section first.
 </details>
 
-
-### Reminders For Editing
-<ul class="task-list">
-<li><p><strong>DO NOT CHANGE</strong> the line's code (ex: Ep3_Quna#0). Only edit the text in the quotes!</p></li>
-<li><p>The tag &lt;br&gt; starts the translations on a new line. Only worry about these if formatting is necessary (Client orders, daily orders, etc.) Normal NPC chatter/story text _should_ automatically do this.</p></li>
-<li><p>The tag &lt;%me&gt; puts the player's name where the tag is.</p></li>
-<li><p>To use quotes inside strings, use \"". For example: "ARKS stands for \""ARTIFICIAL RELICT TO KEEP SPECIES\"". Isn't that neat?"</p></li>
-<li><p>The minimum supported resolution is 1280x720, text should not cut off at this resolution. There are no guarantees for lower resolutions.</p>
-<li><p>Weapon potential descriptions have a maximum limit of 22 characters per line. Lines should be 5 lines max and shouldn't exceed that number for aesthetic purposes, but can if the wording is too big.</p>
-<li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
-
-<ul class="task-list">
-<li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
-</ul>
-</li>
-</ul>
-
 ### Creating A Pull Request (Sending Us Your Work)
 
 The final step in this process is sending us a PR with your changes. You *can* edit things and change them after submitting a PR, it will automatically be updated with new changes you make until it's merged.
@@ -129,3 +112,64 @@ The final step in this process is sending us a PR with your changes. You *can* e
 7. Someone from the team will look over it, comment on anything that needs to be fixed or what fails, and eventually merge it into the patch if everything works out.
 
 Congratulations, you've helped work on the PSO2 English patch! Your changes will show the next time the patch is built, which is typically weekly. Thank you very much! \o/
+
+## Formatting Information (~~#MetaStrats~~)
+
+#### Miscellanous Information
+<ul class="task-list">
+<li><p><strong>DO NOT CHANGE</strong> the line's code (ex: Ep3_Quna#0). Only edit the text in the quotes!</p></li>
+<li><p>The tag &lt;br&gt; starts the translations on a new line. Only worry about these if formatting is necessary (Client orders, daily orders, etc.) Normal NPC chatter/story text _should_ automatically do this.</p></li>
+<li><p>The tag &lt;%me&gt; puts the player's name where the tag is.</p></li>
+<li><p>To use quotes inside strings, use \"". For example: "ARKS stands for \""ARTIFICIAL RELICT TO KEEP SPECIES\"". Isn't that neat?"</p></li>
+<li><p>The minimum supported resolution is 1280x720, text should not cut off at this resolution. There are no guarantees for lower resolutions.</p>
+<li><p>Weapon potential descriptions have a maximum limit of 22 characters per line. Lines should be 5 lines max and shouldn't exceed that number for aesthetic purposes, but can if the wording is too big.</p>
+<li><p>Keep the ※ as the reference mark for note lines (usually in yellow).</p>
+<li><p>Use the full width asterisk '＊' for camo names and not the default one '*'.</p>
+<li><p>「」 『』 Single and double quotation marks should be replaced by English quotes '"'.</p>
+<li><p>The \u3000 formatting codes can be replaced by a space or a double space, or left alone if used for formatting text to look a certain way.</p>
+<li><p>Replace the Japanese numbers and punctuation ?/！/（ ）/…/ー/＃/：... with their English counterparts.</p>
+<li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
+
+<ul class="task-list">
+<li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
+</ul>
+</li>
+</ul>
+
+#### Auto Wrapping Text
+Some text boxes will automatically wrap the text when it exceeds a certain limit. Note that the game can [b]and will[/b] split text using punctuation as well. A list of boxes and their "wrappability" (patent pending) is listed below:
+```
+Full Width Ribbons: no
+CO Descriptions: no
+Tutorial Windows: yes
+Loading Tips: no
+NPC Dialogue: yes
+Mag's "Check Actions": no
+Item Descriptions: no
+Potentials: no
+Title Details: yes
+Block Descriptions: yes
+Confirmation Windows: yes
+Bingo Order Details: yes
+Quest Descriptions: yes
+```
+
+#### Capitalization
+Not all words are created equal - Certain ones should be capitalized. The following items should have Every World In Them Capatizalized (with exceptions to this rule listed below them):
+```
+Window Titles
+Job Subtitles
+Story Titles
+Ratio/Checkboxes
+Buttons
+Abbreviations
+```
+
+Some words should not be capitalized (unless they are first word):
+```- Articles: a, an, the
+- Conjunctions: and, as, but, for, if, nor, once, or, so, than, that, till, when, yet
+- Prepositions: at, by, down, for, from, in, into, like, near, of, off, on, onto, over, past, to, upon, with
+'。' Japanese period: English titles and sub-titles should not end with a period.```
+
+So if there was a mission named "towards the future", we would label it as "Towards the Future". If someone was talking about going towards the future literally, we would format it as "I will keep looking forward, towards the future!".
+
