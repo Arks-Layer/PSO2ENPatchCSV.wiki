@@ -128,16 +128,10 @@ Congratulations, you've helped work on the PSO2 English patch! Your changes will
 <li><p>「」 『』 Single and double quotation marks should be replaced by English quotes '"'.</p>
 <li><p>The \u3000 formatting codes can be replaced by a space or a double space, or left alone if used for formatting text to look a certain way.</p>
 <li><p>Replace the Japanese numbers and punctuation ?/！/（ ）/…/ー/＃/：... with their English counterparts.</p>
-<li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
-
-<ul class="task-list">
-<li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
-</ul>
-</li>
 </ul>
 
 #### Auto Wrapping Text
-Some text boxes will automatically wrap the text when it exceeds a certain limit. Note that the game can [b]and will[/b] split text using punctuation as well. A list of boxes and their "wrappability" (patent pending) is listed below:
+Some text boxes will automatically wrap the text when it exceeds a certain limit. Note that the game can **and will** split text using punctuation as well. A list of boxes and their "wrappability" (patent pending) is listed below:
 ```
 Full Width Ribbons: no
 CO Descriptions: no
@@ -155,7 +149,7 @@ Quest Descriptions: yes
 ```
 
 #### Capitalization
-Not all words are created equal - Certain ones should be capitalized. The following items should have Every World In Them Capatizalized (with exceptions to this rule listed below them):
+Not all words are created equal - Certain ones should be capitalized. The following items should have every world in them capatizalized (with exceptions to this rule listed below them):
 ```
 Window Titles
 Job Subtitles
@@ -173,3 +167,9 @@ Some words should not be capitalized (unless they are first word):
 
 So if there was a mission named "towards the future", we would label it as "Towards the Future". If someone was talking about going towards the future literally, we would format it as "I will keep looking forward, towards the future!".
 
+For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
+
+<ul class="task-list">
+<li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
+</ul>
+</li>
