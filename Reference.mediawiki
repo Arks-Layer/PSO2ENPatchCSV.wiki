@@ -22,6 +22,8 @@ You may use the terms in the reference category for your convenience when transl
 |-
 | サモナー || Summoner || Su
 |-
+| ヒーロー || Hero || Hr
+|-
 |}
 
 
