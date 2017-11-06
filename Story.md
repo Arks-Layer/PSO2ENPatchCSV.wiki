@@ -418,7 +418,7 @@
 <tbody>
 <tr>
 <td>「アビス」システム</td>
-<td>AVIS</td>
+<td>Abyss System</td>
 </tr>
 <tr>
 <td>造龍計画</td>
