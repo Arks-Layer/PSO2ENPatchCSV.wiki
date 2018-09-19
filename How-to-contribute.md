@@ -49,7 +49,7 @@ There's several different methods to edit the files. Each person prefers a diffe
 
 We copy the first sentence from the chatlog. If it's not copy-able, you can [take a picture and use some OCR programs to read it for you](https://support.google.com/translate/answer/6142483) (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
 
-On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-public room and type "~jpsearch 目標、さらに移動速度上昇！".
+On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-reporting room and type "~jpsearch 目標、さらに移動速度上昇！".
 ![](https://i.imgur.com/ZHPT0hS.png)
 
 This tells us that the text we want to translate is in the "co_046001.csv" file.
@@ -108,7 +108,7 @@ The final step in this process is sending us a PR with your changes. You *can* e
 3. Click "New Pull Request"
 4. Look over your changes and make sure everything is as you want it, then click "Create Pull Request".
 5. Give it a title and write a summary of the changes and anything else you need to explain.
-6. Once you're ready, click "Create pull request" and it'll be sent to us and posted in the #translations-public room.
+6. Once you're ready, click "Create pull request" and it'll be sent to us and posted in the #translations-reporting room.
 7. Someone from the team will look over it, comment on anything that needs to be fixed or what fails, and eventually merge it into the patch if everything works out.
 
 Congratulations, you've helped work on the PSO2 English patch! Your changes will show the next time the patch is built, which is typically weekly. Thank you very much! \o/
