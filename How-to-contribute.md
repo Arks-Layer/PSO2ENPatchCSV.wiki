@@ -57,12 +57,7 @@ This tells us that the text we want to translate is in the "co_046001.csv" file.
 ### Finding/Editing/Translating The Files
 
 <details>
-  <summary>1) Using Arks-Layer Online Editor (Easy)</summary>
-  Work in progress, will be updated when it's ready.
-</details>
-
-<details>
-  <summary>2) Using GitHub's Online Editor (Easy)</summary>
+  <summary>1) Using GitHub's Online Editor (Easy)</summary>
 
 1. In your online fork's main page, click "Find File" and paste the file you're looking for, "co_046001.csv".
 2. Click the result and you'll be taken to the file's page. For instance, this file should be in https://github.com/AidasTutorialAccount/PSO2ENPatchCSV/blob/EN/Dialogue/Mid-Mission/EP4/co_046001.csv (Replacing AidasTutorialAccount with your username)
@@ -81,7 +76,7 @@ co_046001_0020#0,"""Abnormal activity detected in the target! <br>How could it s
 </details>
 
 <details>
-  <summary>3) Using a local copy of your fork (Advanced)</summary>
+  <summary>2) Using a local copy of your fork (Advanced)</summary>
 
 1. Find the local file that you want to edit. In this case, it's "co_046001.csv", which is wherever your repo was saved, then in the /Dialogue/Mid-Mission/EP4/ folder.
 2. Now, this file is translated, but if it were _not_, it would look like this:
