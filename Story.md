@@ -21,7 +21,7 @@
 </tr>
 <tr>
 <td>ヴァルナ</td>
-<td>Valna</td>
+<td>Varuna</td>
 </tr>
 <tr>
 <td>ルツ</td>
