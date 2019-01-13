@@ -19,7 +19,7 @@
 <li><p>The minimum supported resolution is 1280x720, text should not cut off at this resolution. There are no guarantees for lower resolutions.</p>
 <li><p>Weapon potential descriptions have a maximum limit of 22 characters per line. Lines should be 5 lines max and shouldn't exceed that number for aesthetic purposes, but can if the wording is too big.</p>
 <li><p>For translations that refer to names (classes, items, enemies, etc), please treat them as proper nouns and use uppercase for the first letter of each word. </p>
-<li><p>Always compare the Japanese source first before editing the English branch.</p>
+<li><p>Always compare the Japanese source first before editing the English branch.</p></li>
 
 <ul class="task-list">
 <li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
