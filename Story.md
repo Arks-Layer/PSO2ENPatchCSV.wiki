@@ -65,7 +65,7 @@
 </tr>
 <tr>
 <td>メルフォンシーナ</td>
-<td>Melphonsina (Real name: Melrondia)</td>
+<td>Melphonsina</td>
 </tr>
 <tr>
 <td>ゲッテムハルト</td>
