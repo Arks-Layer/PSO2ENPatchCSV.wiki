@@ -24,6 +24,7 @@
 			<li>example: Heretic queen -&gt; Heretic Queen, Nagisa eye patch -&gt; Nagisa Eye Patch</li>
 			</ul>
 		</li>
+                <li>We do not use the community term of affixing/affix when referring to the process of adding special abilities or special abilities.</li>
 	</ul>
 
 <h3>References on names</h3>
