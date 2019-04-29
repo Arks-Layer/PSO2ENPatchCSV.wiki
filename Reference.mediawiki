@@ -24,6 +24,8 @@ You may use the terms in the reference category for your convenience when transl
 |-
 | ヒーロー || Hero || Hr
 |-
+| ファントム || Phantom | Ph
+|-
 |}
 
 
