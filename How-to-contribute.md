@@ -41,7 +41,8 @@ There's several different methods to edit the files. Each person prefers a diffe
 
 **Scenario**: We've found some untranslated text in the Mother EQ! We see an untranslated NPC string in our chatlog:
 
-```目標、さらに移動速度上昇！
+```
+目標、さらに移動速度上昇！
 目標の反応に異常を感知！
 こんな力を残していたなんて……
 気を付けてください！
