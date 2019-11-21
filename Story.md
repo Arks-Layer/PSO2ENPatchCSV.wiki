@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td>スクナヒメ</td>
-<td>Sukunahime</td>
+<td>Sukuna-hime</td>
 </tr>
 <tr>
 <td>マトイ</td>
