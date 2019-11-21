@@ -24,7 +24,7 @@
 </tr>
 <tr>
 <td>惑星ハルコタン</td>
-<td>Planet Harukotan</td>
+<td>Planet Harkotan</td>
 </tr>
 <tr>
 <td>地球</td>
