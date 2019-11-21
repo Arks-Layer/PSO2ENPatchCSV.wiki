@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td>黒の民</td>
-<td>Kuronian</td>
+<td>Kuronites</td>
 </tr>
 <tr>
 <td>幻創種</td>
