@@ -51,6 +51,7 @@ There's several different methods to edit the files. Each person prefers a diffe
 We copy the first sentence from the chatlog. If it's not copy-able, you can [take a picture and use some OCR programs to read it for you](https://support.google.com/translate/answer/6142483) (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
 
 On the PSO2 Discord (http://discord.gg/PSO2), we go to the #translations-reporting room and type "~jpsearch 目標、さらに移動速度上昇！".
+
 ![](https://i.imgur.com/ZHPT0hS.png)
 
 This tells us that the text we want to translate is in the "co_046001.csv" file.
